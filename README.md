@@ -1,2 +1,3 @@
-# FastDL-Releases
-FastDL installer downloads and updates
+# FastDL Downloads
+
+Download the latest FastDL installer from the Releases page.
